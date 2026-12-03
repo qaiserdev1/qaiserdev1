@@ -29,15 +29,6 @@ Also building FluxDispatch: Angular, NestJS, PostgreSQL, Redis, Docker.
 }
 ```
 
-## `~/activity`
-
-<p align="center">
-  <img src="./assets/activity.svg" alt="Combined public contribution activity for @muhammadqaiser7777 and @qaiserdev1" width="100%">
-</p>
-
-Combined public activity from `@muhammadqaiser7777` and this account over the
-last 12 months. The old account is inactive; current work lives here.
-
 ## `~/contact`
 
 `linkedin` [qaiser-akram](https://www.linkedin.com/in/qaiser-akram-052111202) ·
